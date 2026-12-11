@@ -8,9 +8,9 @@
 
 | Вид камня | Предмет (как выглядит) | Что делает | Пример из билда |
 |---|---|---|---|
-| Камень умений | ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSkillGem.webp) Неогранённый камень умения / Uncut Skill Gem | даёт кнопку: вставили – умение появилось на панели | ![\|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FreezingTrap.png?key=K1y6XhE8aF4p3vfNzt3aww) Freezing Trap, ![\|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Shroud.png?key=IIxti92c4TojueOH2SHzdw) Покров / Shroud |
-| Камень духа (Spirit Gem) | ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSkillGemBuff.webp) Неогранённый камень духа / Uncut Spirit Gem | это не кнопка, а постоянный эффект; за него платят частью духа | ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp) Вестник льда / Herald of Ice – 30 духа |
-| Камень поддержки | ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSupportGem.webp) Неогранённый камень поддержки / Uncut Support Gem | сам по себе кнопки не даёт, а усиливает умение, в которое его вставили | ![\|24](https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrutalitySupport.webp) Жестокость / Brutality внутри Freezing Trap |
+| Камень умений | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSkillGem.webp" width="24"> Неогранённый камень умения / Uncut Skill Gem | даёт кнопку: вставили – умение появилось на панели | <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FreezingTrap.png?key=K1y6XhE8aF4p3vfNzt3aww" width="24"> Freezing Trap, <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Shroud.png?key=IIxti92c4TojueOH2SHzdw" width="24"> Покров / Shroud |
+| Камень духа (Spirit Gem) | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSkillGemBuff.webp" width="24"> Неогранённый камень духа / Uncut Spirit Gem | это не кнопка, а постоянный эффект; за него платят частью духа | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp" width="24"> Вестник льда / Herald of Ice – 30 духа |
+| Камень поддержки | <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/UncutSupportGem.webp" width="24"> Неогранённый камень поддержки / Uncut Support Gem | сам по себе кнопки не даёт, а усиливает умение, в которое его вставили | <img src="https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrutalitySupport.webp" width="24"> Жестокость / Brutality внутри Freezing Trap |
 
 «Неогранённый» значит, что камень ещё без конкретного умения: вы находите предмет с такой иконкой и только потом решаете, какое умение из него вырезать. Тип камня и его иконка видны сразу, а выбор умения остаётся на потом.
 
@@ -33,15 +33,15 @@
 Переключение между наборами – часть игры: ловушки бросаете с одного набора, а умения скрытности жмёте с другого.
 
 > [!warning] Название с двумя смыслами
-> «Ловушка со шрапнелью» / Shrapnel Trap – это и оружие, и отдельный камень умения (![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowShrapnelTrap.png?key=nZzoC5EHaSnsBm6DPW4Zfw) Shrapnel Trap). В таблице оружия ниже речь об оружии, а в описании ротации – о камне умения.
+> «Ловушка со шрапнелью» / Shrapnel Trap – это и оружие, и отдельный камень умения (<img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowShrapnelTrap.png?key=nZzoC5EHaSnsBm6DPW4Zfw" width="24"> Shrapnel Trap). В таблице оружия ниже речь об оружии, а в описании ротации – о камне умения.
 
 ### Что улучшать, а что нет
 
 - Улучшаем ТОЛЬКО ловушку-оружие: сферы / Orbs, гнёзда / Sockets, руны / Runes, качество / Quality – всё сюда. Крупные улучшения по плану – на уровнях 16, 33 и 46. Сами умения растут отдельно: вставили камень умения более высокого уровня – умение стало сильнее.
 - Кинжал в кампании не улучшаем: тратить на него ресурсы – зря. Просто меняйте на любой рабочий, если выпал получше.
-- Дорогие сферы – ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp) Сфера возвышения / Exalted Orb, ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp) Сфера царей / Regal Orb и ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp) Сфера алхимии / Orb of Alchemy – тратим с осторожностью; см. раздел «Валюта: полный список».
+- Дорогие сферы – <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp" width="24"> Сфера возвышения / Exalted Orb, <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp" width="24"> Сфера царей / Regal Orb и <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp" width="24"> Сфера алхимии / Orb of Alchemy – тратим с осторожностью; см. раздел «Валюта: полный список».
 - Сфера астромантии / Artificer's Orb – тратим свободно: её легко восполнять. Подбирайте с пола предметы с гнёздами и разбирайте их на Верстаке для разборки / Salvage Bench – из них падают Осколки астромантии / Artificer's Shard, а 10 осколков складываются в одну Сферу астромантии.
-- Всё, что дешевле Сферы возвышения, тратим свободно: ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp) Сфера превращения / Orb of Transmutation и ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp) Сфера усиления / Orb of Augmentation – на текущие улучшения, ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp) Точильный камень / Blacksmith's Whetstone – на качество оружия.
+- Всё, что дешевле Сферы возвышения, тратим свободно: <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp" width="24"> Сфера превращения / Orb of Transmutation и <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp" width="24"> Сфера усиления / Orb of Augmentation – на текущие улучшения, <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp" width="24"> Точильный камень / Blacksmith's Whetstone – на качество оружия.
 - Сапоги со скоростью бега – приоритет. Сопротивления стихиям – как получится.
 - Руны / Runes: в броню – жизнь и сопротивления, в ловушку-оружие – железную (Iron; точное название сверить в игре).
 
@@ -79,14 +79,14 @@
 
 | Иконка | RU / EN | Что делает | Когда тратить |
 |---|---|---|---|
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp) | Сфера превращения / Orb of Transmutation | делает обычный предмет волшебным, с 1 свойством | тратим свободно |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp) | Сфера усиления / Orb of Augmentation | добавляет волшебному предмету ещё одно случайное свойство | тратим свободно |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp) | Точильный камень / Blacksmith's Whetstone | повышает качество боевого оружия | тратим свободно |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp) | Сфера царей / Regal Orb | делает волшебный предмет редким: старые свойства остаются и добавляется новое | тратим с осторожностью |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp) | Сфера алхимии / Orb of Alchemy | делает обычный предмет редким с 4 случайными свойствами (старые не сохранятся) | тратим с осторожностью |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp) | Сфера возвышения / Exalted Orb | добавляет редкому предмету ещё одно случайное свойство | тратим с утроенной осторожностью ближе к концу кампании |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyModValues.webp) | Божественная сфера / Divine Orb | меняет числовые значения свойств предмета | в кампании не тратим вообще |
-| ![\|24](https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddEquipmentSocket.webp) | Сфера астромантии / Artificer's Orb | добавляет гнездо для усилителей в боевое оружие, жезл, посох или доспехи | тратим свободно – восполняется разборкой |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp" width="24"> | Сфера превращения / Orb of Transmutation | делает обычный предмет волшебным, с 1 свойством | тратим свободно |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp" width="24"> | Сфера усиления / Orb of Augmentation | добавляет волшебному предмету ещё одно случайное свойство | тратим свободно |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp" width="24"> | Точильный камень / Blacksmith's Whetstone | повышает качество боевого оружия | тратим свободно |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp" width="24"> | Сфера царей / Regal Orb | делает волшебный предмет редким: старые свойства остаются и добавляется новое | тратим с осторожностью |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp" width="24"> | Сфера алхимии / Orb of Alchemy | делает обычный предмет редким с 4 случайными свойствами (старые не сохранятся) | тратим с осторожностью |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp" width="24"> | Сфера возвышения / Exalted Orb | добавляет редкому предмету ещё одно случайное свойство | тратим с утроенной осторожностью ближе к концу кампании |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyModValues.webp" width="24"> | Божественная сфера / Divine Orb | меняет числовые значения свойств предмета | в кампании не тратим вообще |
+| <img src="https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddEquipmentSocket.webp" width="24"> | Сфера астромантии / Artificer's Orb | добавляет гнездо для усилителей в боевое оружие, жезл, посох или доспехи | тратим свободно – восполняется разборкой |
 
 > [!tip] Вкладки – на официальном сайте, а не в Steam
 > Вкладки покупаются за настоящие деньги, а не за игровое золото. Если надумаете покупать вкладки (хотя бы под валюту), берите их на официальном сайте – там дешевле, чем через Steam. Платится обычной российской картой: в способах оплаты выбрать «700+ Payment Methods ... via Xsolla BUY», дальше ничего не заполнять, нажать «Pay with QR code» и отсканировать QR-код из мобильного банка – оплата уйдёт по СБП.
@@ -97,31 +97,31 @@
 
 ### Уровни 1–5: первые кнопки
 
-Берём: ![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Shroud.png?key=IIxti92c4TojueOH2SHzdw) Покров / Shroud (с самого начала) → ![|24](https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp) Удар гадюки / Viper Strike (в городе) → ![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/EtherealKnives.png?key=sozdzKsdDcoSlsvdn4djPw) Бесплотные ножи / Ethereal Knives (в Clearfell) → ![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FreezingTrap.png?key=K1y6XhE8aF4p3vfNzt3aww) Freezing Trap (камень падает с босса Devourer в Mud Barrow).
+Берём: <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Shroud.png?key=IIxti92c4TojueOH2SHzdw" width="24"> Покров / Shroud (с самого начала) → <img src="https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp" width="24"> Удар гадюки / Viper Strike (в городе) → <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/EtherealKnives.png?key=sozdzKsdDcoSlsvdn4djPw" width="24"> Бесплотные ножи / Ethereal Knives (в Clearfell) → <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FreezingTrap.png?key=K1y6XhE8aF4p3vfNzt3aww" width="24"> Freezing Trap (камень падает с босса Devourer в Mud Barrow).
 
 Кнопки: Покров → Бесплотные ножи из скрытности (они её не ломают) → Freezing Trap → добить Ударом гадюки, если на цели есть метки проколов, или броском камня «Ловушка со шрапнелью», если меток нет.
 
 ### Уровни 6–14: появляется главный добиватель
 
-Добавляется: ![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/ConcussiveTrap.png?key=_P2YqlJsMEA6wF2QtJXMCw) Concussive Trap (камень с босса Rust King в Red Vale) – бьёт только по замороженным; ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/LightningStormSkillGem.webp) Гроза / Thunderstorm и ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/FrostBombSkillGem.webp) Морозная бомба / Frost Bomb – под боссов; ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp) Вестник льда / Herald of Ice – первый камень духа. А про ![|24](https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp) Удар гадюки / Viper Strike забываем и закидываем в сундук – он был временным добивателем первых пяти уровней.
+Добавляется: <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/ConcussiveTrap.png?key=_P2YqlJsMEA6wF2QtJXMCw" width="24"> Concussive Trap (камень с босса Rust King в Red Vale) – бьёт только по замороженным; <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/LightningStormSkillGem.webp" width="24"> Гроза / Thunderstorm и <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/FrostBombSkillGem.webp" width="24"> Морозная бомба / Frost Bomb – под боссов; <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp" width="24"> Вестник льда / Herald of Ice – первый камень духа. А про <img src="https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp" width="24"> Удар гадюки / Viper Strike забываем и закидываем в сундук – он был временным добивателем первых пяти уровней.
 
 По толпе врагов: Freezing Trap – и всё. По боссу: заранее 4 броска «Ловушки со шрапнелью» → Гроза → Морозная бомба → 2x Freezing Trap → если босс замёрз: 3x Concussive Trap → Покров (возвращает ловушкам заряды) → повтор. Не замёрз – добавьте шрапнель перед вторым Freezing Trap.
 
 ### Уровни 15–30: метки и первое восхождение
 
-Добавляется: ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/FreezingMarkSkillGem.webp) Морозная метка / Freezing Mark – на боссов и редких врагов, вешать ДО заморозки. После первого восхождения Бесплотные ножи убираем из билда – они больше не нужны.
+Добавляется: <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/FreezingMarkSkillGem.webp" width="24"> Морозная метка / Freezing Mark – на боссов и редких врагов, вешать ДО заморозки. После первого восхождения Бесплотные ножи убираем из билда – они больше не нужны.
 
 По боссу: 4 Ловушки со шрапнелью → Морозная бомба → Морозная метка → 2x Freezing Trap → если замёрз: 3x Concussive Trap → Покров → повтор.
 
 ### Уровни 31–51: взрывы и электричество
 
-Добавляется: ![|24](https://cdn.poe2db.tw/image/1.0.0/Detonate.webp) Detonate – добивает всю группу из скрытности; ![|24](https://cdn.poe2db.tw/image/1.0.0/Electrocution_Trap.webp) Electrocution Trap – ставится сразу после генераторов проколов, чтобы метки били молнией.
+Добавляется: <img src="https://cdn.poe2db.tw/image/1.0.0/Detonate.webp" width="24"> Detonate – добивает всю группу из скрытности; <img src="https://cdn.poe2db.tw/image/1.0.0/Electrocution_Trap.webp" width="24"> Electrocution Trap – ставится сразу после генераторов проколов, чтобы метки били молнией.
 
 По боссу: 4 Ловушки со шрапнелью → Морозная бомба → Морозная метка → 2x Freezing Trap → Покров → 4x Concussive Trap → Detonate из скрытности.
 
 ### Уровни 52+: новый набор умений
 
-Меняется: ![|24](https://cdn.poe2db.tw/image/1.0.0/Cluster_Trap.webp) Cluster Trap берёт урон на себя (Concussive Trap убираем), ![|24](https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/NullTrap.png?key=-774gH6mdJANi0euK89gAQ) Null Trap чистит толпу одной кнопкой; проклятие – ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WitchVulnerabilitySkillGem.webp) Беззащитность / Vulnerability до третьего восхождения, после него – ![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WitchDespairSkillGem.webp) Отчаяние / Despair.
+Меняется: <img src="https://cdn.poe2db.tw/image/1.0.0/Cluster_Trap.webp" width="24"> Cluster Trap берёт урон на себя (Concussive Trap убираем), <img src="https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/NullTrap.png?key=-774gH6mdJANi0euK89gAQ" width="24"> Null Trap чистит толпу одной кнопкой; проклятие – <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WitchVulnerabilitySkillGem.webp" width="24"> Беззащитность / Vulnerability до третьего восхождения, после него – <img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WitchDespairSkillGem.webp" width="24"> Отчаяние / Despair.
 
 По боссу: 4 Ловушки со шрапнелью → Cluster Trap → проклятие → Electrocution Trap → Cluster Trap → Electrocution Trap; при необходимости добавить Freezing Trap.
 
@@ -130,9 +130,9 @@
 
 ## Первый камень духа – что выбрать
 
-Когда получите выбор камня духа (Spirit Gem), берите **![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp) Вестник льда / Herald of Ice**: он занимает 30 духа, работает постоянно и взрывает замороженных врагов при зачистке. Это первый камень духа в билде (уровни 6–14).
+Когда получите выбор камня духа (Spirit Gem), берите **<img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/HeraldofIceSkillGem.webp" width="24"> Вестник льда / Herald of Ice**: он занимает 30 духа, работает постоянно и взрывает замороженных врагов при зачистке. Это первый камень духа в билде (уровни 6–14).
 
-Дальше по плану: **![|24](https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WindDancerSkillGem.webp) Танцующий с ветром / Wind Dancer** (с 52-го уровня, для защиты). ![|24](https://cdn.poe2db.tw/image/1.0.0/Scrap_Collector.webp) Scrap Collector тоже занимает 30 духа, но он рассчитан на уровни 46+ и продвинутую ротацию.
+Дальше по плану: **<img src="https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/WindDancerSkillGem.webp" width="24"> Танцующий с ветром / Wind Dancer** (с 52-го уровня, для защиты). <img src="https://cdn.poe2db.tw/image/1.0.0/Scrap_Collector.webp" width="24"> Scrap Collector тоже занимает 30 духа, но он рассчитан на уровни 46+ и продвинутую ротацию.
 
 ## Восхождение / Ascendancy: подкласс, который выбираете сами
 
@@ -165,3 +165,5 @@
 - [ ] Первый камень духа – Вестник льда / Herald of Ice.
 - [ ] В древе пассивных умений – всё, что даёт урон; защиту в кампанию не берём (оговорка: энергетический щит на раннем этапе, возможно, стоит взять – он нужен для Испытания Сехема).
 - [ ] Сапоги со скоростью бега – приоритет; сопротивления – как получится.
+
+*Источник: https://github.com/excode404-lab/poe2-builds/blob/main/poe2_shadow_trapper_first_steps.md – правки принимаются там.*
